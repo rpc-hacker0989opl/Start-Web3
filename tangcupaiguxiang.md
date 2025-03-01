@@ -7,7 +7,7 @@ timezone: UTC+8
 
 # tangcupaiguxiang
 
-1. 连PR都摸不懂的小白一个
+1. 小白
 2. 会
 3. @tangcupaiguxiang
 
